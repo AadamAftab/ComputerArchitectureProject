@@ -1,0 +1,32 @@
+LOAD M(35) | STORE M(36)
+LOAD M(50) | STORE M(37)
+
+LOAD M(36) | ADD* M(37)
+STORE M(36) | NOP
+
+LOAD M(37) | ADD M(48)
+STORE M(37) | NOP
+
+LOAD M(49) | SUB M(37)
+JUMP+ M(2) | NOP
+
+HALT | NOP
+
+35: 0
+36: 0
+37: 0
+
+38: 10
+39: 10
+40: 10
+41: 10
+42: 10
+43: 10
+44: 10
+45: 10
+46: 9
+47: 10
+
+48: 1
+49: 47
+50: 38
